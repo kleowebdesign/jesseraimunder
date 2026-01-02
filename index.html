@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartão de Visitas - Marido de Aluguel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans', sans-serif;
+            background-color: #f3f4f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Dimensões baseadas na proporção 9x5 de um cartão físico */
+        .business-card {
+            width: 450px;
+            height: 250px;
+            background-color: white;
+            border: 1px solid #d1d5db;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .photo-placeholder {
+            width: 90px;
+            height: 90px;
+            border: 2px solid black;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 10px;
+            font-weight: bold;
+            text-align: center;
+            background-color: #f9fafb;
+            flex-shrink: 0;
+        }
+
+        .content-area {
+            display: flex;
+            padding: 25px;
+            flex-grow: 1;
+        }
+
+        .details {
+            margin-left: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .footer-bar {
+            background-color: black;
+            color: white;
+            height: 45px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            font-size: 14px;
+        }
+
+        /* Ajuste responsivo para telemóveis */
+        @media (max-width: 480px) {
+            .business-card {
+                width: 320px;
+                height: auto;
+                min-height: 200px;
+            }
+            .content-area {
+                padding: 15px;
+            }
+            .photo-placeholder {
+                width: 70px;
+                height: 70px;
+            }
+            .footer-bar {
+                font-size: 11px;
+                height: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="business-card">
+        <!-- Área Principal -->
+        <div class="content-area">
+            <!-- Espaço para Foto -->
+            <div>
+                 <img src="assets/img/images-_1_.png" alt="Um texto descritivo">
+
+            </div>
+
+            <!-- Informações -->
+            <div class="details">
+                <h1 class="text-xl font-bold uppercase tracking-tight leading-none mb-1">JESSÉ RAIMUNDER</h1>
+                <p class="text-sm italic text-gray-700 mb-3">Marido de Aluguel</p>
+                
+                <div class="w-full h-[1px] bg-black mb-3"></div>
+                
+                <ul class="text-[11px] space-y-1">
+                    <li>• Reparos Elétricos e Hidráulicos</li>
+                    <li>• Pintura e Pequenas Reformas</li>
+                    <li>• Montagem de Móveis</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Rodapé de Contacto -->
+        <div class="footer-bar">
+            <span class="font-bold">WhatsApp: (51) 983193635</span>
+            <span class="opacity-90">Atendimento 24h</span>
+        </div>
+    </div>
+
+</body>
+</html>
